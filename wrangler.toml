@@ -1,0 +1,10 @@
+name = "ccms-project"
+compatibility_date = "2024-09-23"
+
+# Cloudflare Pages Static Assets Deployment Config
+[site]
+bucket = "./frontend/dist"
+
+# For Cloudflare Python Workers API (optional)
+# main = "backend/app/main.py"
+# compatibility_flags = ["python_workers"]

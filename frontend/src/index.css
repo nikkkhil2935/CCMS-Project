@@ -1,0 +1,73 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --font-sans: 'Inter', system-ui, sans-serif;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: #F7F8FA;
+    color: #111827;
+  }
+}
+
+/* Custom scrollbars for clinical UI */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #F1F5F9;
+}
+::-webkit-scrollbar-thumb {
+  background: #CBD5E1;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94A3B8;
+}
+
+/* Field animation state when updated by AI */
+.field-ai-updated {
+  animation: flashAmber 2.5s ease-in-out forwards;
+}
+
+@keyframes flashAmber {
+  0% {
+    background-color: #FEF3C7;
+    border-color: #F59E0B;
+    box-shadow: 0 0 0 2px rgba(245, 158, 11, 0.2);
+  }
+  70% {
+    background-color: #FEF3C7;
+    border-color: #F59E0B;
+    box-shadow: 0 0 0 2px rgba(245, 158, 11, 0.2);
+  }
+  100% {
+    background-color: #FFFFFF;
+    border-color: #E2E6EA;
+    box-shadow: none;
+  }
+}
+
+/* Toast slide in animation */
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateX(100%);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* Recharts custom font */
+.recharts-text {
+  font-family: 'Inter', system-ui, sans-serif !important;
+}
