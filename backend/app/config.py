@@ -12,7 +12,7 @@ class Settings(BaseSettings):
     APP_ENV: str = "development"
     BACKEND_PORT: int = 8085
     CORS_ORIGINS: str = "http://localhost:5173,http://localhost:3000,http://127.0.0.1:5173"
-    SECRET_KEY: str = "aivoa_secret_key_pharma_qms_2026"
+    SECRET_KEY: str = os.getenv("SECRET_KEY", "dev_secret_key_change_in_production")
     
     UPLOAD_DIR: str = "./uploads"
     MAX_FILE_SIZE_MB: int = 10
